@@ -1,0 +1,12 @@
+{
+  "name": "talklive-brazil",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TalkLive Brazil — Poste. Converse. Ligue. Rede social própria de Valdeci Gomes dos Santos.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
